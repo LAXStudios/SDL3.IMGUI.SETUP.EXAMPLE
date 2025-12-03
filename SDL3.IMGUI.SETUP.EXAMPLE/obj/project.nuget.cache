@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "+s711gqZhk4=",
+  "success": true,
+  "projectFilePath": "/home/lax/RiderProjects/SDL3.IMGUI.SETUP.EXAMPLE/SDL3.IMGUI.SETUP.EXAMPLE/SDL3.IMGUI.SETUP.EXAMPLE.csproj",
+  "expectedPackageFiles": [
+    "/home/lax/.nuget/packages/hexa.net.imgui/2.2.10-prerelease/hexa.net.imgui.2.2.10-prerelease.nupkg.sha512",
+    "/home/lax/.nuget/packages/hexa.net.imgui.backends.sdl3/1.0.19-prerelease/hexa.net.imgui.backends.sdl3.1.0.19-prerelease.nupkg.sha512",
+    "/home/lax/.nuget/packages/hexa.net.sdl3/1.2.16/hexa.net.sdl3.1.2.16.nupkg.sha512",
+    "/home/lax/.nuget/packages/hexagen.runtime/1.1.21/hexagen.runtime.1.1.21.nupkg.sha512",
+    "/home/lax/.nuget/packages/microsoft.dotnet.ilcompiler/9.0.9/microsoft.dotnet.ilcompiler.9.0.9.nupkg.sha512",
+    "/home/lax/.nuget/packages/microsoft.net.illink.tasks/9.0.9/microsoft.net.illink.tasks.9.0.9.nupkg.sha512",
+    "/home/lax/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.9/microsoft.aspnetcore.app.ref.9.0.9.nupkg.sha512",
+    "/home/lax/.nuget/packages/runtime.linux-x64.microsoft.dotnet.ilcompiler/9.0.9/runtime.linux-x64.microsoft.dotnet.ilcompiler.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

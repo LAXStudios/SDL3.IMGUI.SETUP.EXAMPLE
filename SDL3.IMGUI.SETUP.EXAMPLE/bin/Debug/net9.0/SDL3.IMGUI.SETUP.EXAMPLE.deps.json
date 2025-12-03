@@ -1,0 +1,247 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SDL3.IMGUI.SETUP.EXAMPLE/1.0.0": {
+        "dependencies": {
+          "Hexa.NET.ImGui": "2.2.10-prerelease",
+          "Hexa.NET.ImGui.Backends.SDL3": "1.0.19-prerelease",
+          "Hexa.NET.SDL3": "1.2.16",
+          "Microsoft.DotNet.ILCompiler": "9.0.9",
+          "Microsoft.NET.ILLink.Tasks": "9.0.9"
+        },
+        "runtime": {
+          "SDL3.IMGUI.SETUP.EXAMPLE.dll": {}
+        }
+      },
+      "Hexa.NET.ImGui/2.2.10-prerelease": {
+        "dependencies": {
+          "HexaGen.Runtime": "1.1.21"
+        },
+        "runtime": {
+          "lib/net9.0/Hexa.NET.ImGui.dll": {
+            "assemblyVersion": "1.92.1.0",
+            "fileVersion": "1.92.1.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/android-arm64/native/cimgui.so": {
+            "rid": "android-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/android-x64/native/cimgui.so": {
+            "rid": "android-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/cimgui.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/cimgui.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-arm64/native/cimgui.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/cimgui.dylib": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/cimgui.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/cimgui.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/cimgui.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Hexa.NET.ImGui.Backends.SDL3/1.0.19-prerelease": {
+        "dependencies": {
+          "Hexa.NET.ImGui": "2.2.10-prerelease",
+          "HexaGen.Runtime": "1.1.21"
+        },
+        "runtime": {
+          "lib/net9.0/Hexa.NET.ImGui.Backends.SDL3.dll": {
+            "assemblyVersion": "1.0.12.0",
+            "fileVersion": "1.0.12.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux-arm64/native/ImGuiImplSDL3.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/ImGuiImplSDL3.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-arm64/native/ImGuiImplSDL3.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/ImGuiImplSDL3.dylib": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/ImGuiImplSDL3.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/ImGuiImplSDL3.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/ImGuiImplSDL3.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Hexa.NET.SDL3/1.2.16": {
+        "dependencies": {
+          "HexaGen.Runtime": "1.1.21"
+        },
+        "runtime": {
+          "lib/net9.0/Hexa.NET.SDL3.dll": {
+            "assemblyVersion": "3.2.12.0",
+            "fileVersion": "3.2.12.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/android-arm64/native/libSDL3.so": {
+            "rid": "android-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/android-x64/native/libSDL3.so": {
+            "rid": "android-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libSDL3.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libSDL3.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-arm64/native/libSDL3.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/libSDL3.dylib": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/SDL3.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/SDL3.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/SDL3.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "HexaGen.Runtime/1.1.21": {
+        "runtime": {
+          "lib/net9.0/HexaGen.Runtime.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.0.0"
+          }
+        }
+      },
+      "Microsoft.DotNet.ILCompiler/9.0.9": {},
+      "Microsoft.NET.ILLink.Tasks/9.0.9": {}
+    }
+  },
+  "libraries": {
+    "SDL3.IMGUI.SETUP.EXAMPLE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Hexa.NET.ImGui/2.2.10-prerelease": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Gdgm1Uxe5TTM9D1auyNzOVNol/FFkb5XgP/oFT7EctM8jnFbdMc9hRdt6Mo2nbQQfPzu4JjAvkJ89Ff/mswkUg==",
+      "path": "hexa.net.imgui/2.2.10-prerelease",
+      "hashPath": "hexa.net.imgui.2.2.10-prerelease.nupkg.sha512"
+    },
+    "Hexa.NET.ImGui.Backends.SDL3/1.0.19-prerelease": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/twGkMUWjpaLEgfNZoTz3WbYb00DILYx8eA8Xhodgi/TUrH6Zo5LKQJdj9jGq3IDZbDmkBuf80yrc9Nuvk5r+g==",
+      "path": "hexa.net.imgui.backends.sdl3/1.0.19-prerelease",
+      "hashPath": "hexa.net.imgui.backends.sdl3.1.0.19-prerelease.nupkg.sha512"
+    },
+    "Hexa.NET.SDL3/1.2.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jbNibN+rnTVXOGxGd4hSPyDMggeKwoBycd4XcAj+W0YXiLTjKlvap86PYemWpeYYfkxC7jr796qlXAWwN1xiGg==",
+      "path": "hexa.net.sdl3/1.2.16",
+      "hashPath": "hexa.net.sdl3.1.2.16.nupkg.sha512"
+    },
+    "HexaGen.Runtime/1.1.21": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fxSBIroVyuU1CQUSKsE3IZNOW8FlI58zuU1kIG5ZvDH0jtQq5yTPEvPMoNyMB5PrhzYH/taTMqd85VtxcZPD8g==",
+      "path": "hexagen.runtime/1.1.21",
+      "hashPath": "hexagen.runtime.1.1.21.nupkg.sha512"
+    },
+    "Microsoft.DotNet.ILCompiler/9.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jbi92xl2xcwGfdD/XSgOtOtQM5Ra3uXsiFuEyLnqwpHXeWHAutabi/LDu9VQbcuCqmvwOhrA3iFcvTIuFFQ0AQ==",
+      "path": "microsoft.dotnet.ilcompiler/9.0.9",
+      "hashPath": "microsoft.dotnet.ilcompiler.9.0.9.nupkg.sha512"
+    },
+    "Microsoft.NET.ILLink.Tasks/9.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cHi1os/s6aobEgNkbOh/jW+ru//rHuedvj4PmTh2mMY7et/mJjqphBeXeKCesDvMd0+E2JyX9EPZZC4VRKslXg==",
+      "path": "microsoft.net.illink.tasks/9.0.9",
+      "hashPath": "microsoft.net.illink.tasks.9.0.9.nupkg.sha512"
+    }
+  }
+}

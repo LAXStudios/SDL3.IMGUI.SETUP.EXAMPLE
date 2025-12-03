@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/lax/RiderProjects/SDL3.IMGUI.SETUP.EXAMPLE/SDL3.INGUI.SETUP.EXAMPLE/SDL3.INGUI.SETUP.EXAMPLE.csproj": {}
+  },
+  "projects": {
+    "/home/lax/RiderProjects/SDL3.IMGUI.SETUP.EXAMPLE/SDL3.INGUI.SETUP.EXAMPLE/SDL3.INGUI.SETUP.EXAMPLE.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/lax/RiderProjects/SDL3.IMGUI.SETUP.EXAMPLE/SDL3.INGUI.SETUP.EXAMPLE/SDL3.INGUI.SETUP.EXAMPLE.csproj",
+        "projectName": "SDL3.INGUI.SETUP.EXAMPLE",
+        "projectPath": "/home/lax/RiderProjects/SDL3.IMGUI.SETUP.EXAMPLE/SDL3.INGUI.SETUP.EXAMPLE/SDL3.INGUI.SETUP.EXAMPLE.csproj",
+        "packagesPath": "/home/lax/.nuget/packages/",
+        "outputPath": "/home/lax/RiderProjects/SDL3.IMGUI.SETUP.EXAMPLE/SDL3.INGUI.SETUP.EXAMPLE/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/lax/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Hexa.NET.ImGui": {
+              "target": "Package",
+              "version": "[2.2.10-prerelease, )"
+            },
+            "Hexa.NET.ImGui.Backends.SDL3": {
+              "target": "Package",
+              "version": "[1.0.19-prerelease, )"
+            },
+            "Hexa.NET.SDL3": {
+              "target": "Package",
+              "version": "[1.2.16, )"
+            },
+            "Microsoft.DotNet.ILCompiler": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.9, 9.0.9]"
+            },
+            {
+              "name": "runtime.linux-x64.Microsoft.DotNet.ILCompiler",
+              "version": "[9.0.9, 9.0.9]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.110/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
